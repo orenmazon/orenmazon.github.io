@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oren Mazon</title>
+<meta name="description" content="Oren Mazon: MSc Neuroscience (Tel Aviv University). Data analysis projects in neural decoding, SQL analytics and machine learning.">
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f9f9f7; --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+    --border: rgba(11,11,11,0.10); --accent: #2a78d6; --accent-wash: rgba(42,120,214,0.10); --chip: #f0efec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --page: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+      --border: rgba(255,255,255,0.10); --accent: #3987e5; --accent-wash: rgba(57,135,229,0.14); --chip: #262625;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+    --border: rgba(255,255,255,0.10); --accent: #3987e5; --accent-wash: rgba(57,135,229,0.14); --chip: #262625;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 48px 16px 64px; }
+
+  header { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; margin-bottom: 36px; }
+  header img { width: 88px; height: 88px; border-radius: 50%; border: 1px solid var(--border); }
+  header h1 { font-size: 30px; line-height: 1.15; margin: 0 0 4px; letter-spacing: -0.01em; }
+  header .tag { color: var(--ink-2); margin: 0; }
+  .links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; font-size: 15px; }
+  .links a { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); }
+  .links a:hover { color: var(--accent); }
+  .links svg { width: 16px; height: 16px; fill: currentColor; }
+
+  .about { color: var(--ink-2); max-width: 68ch; margin: 0 0 36px; }
+
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 14px; font-weight: 600; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px 22px 18px; }
+  .card h3 { font-size: 20px; margin: 0 0 6px; line-height: 1.25; }
+  .card h3 a { color: var(--ink); }
+  .card .sub { color: var(--ink-2); margin: 0 0 10px; font-weight: 500; }
+  .card p { margin: 0 0 12px; color: var(--ink-2); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .chip { font-size: 12.5px; padding: 3px 9px; border-radius: 999px; background: var(--chip); color: var(--ink-2); }
+  .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; padding: 7px 13px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); }
+  .btn.primary { background: var(--accent-wash); border-color: transparent; color: var(--accent); }
+  .btn:hover { text-decoration: none; border-color: var(--accent); }
+  .btn svg { width: 15px; height: 15px; fill: currentColor; }
+
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px 24px; margin: 0; padding: 0; list-style: none; color: var(--ink-2); }
+  .skills b { color: var(--ink); font-weight: 600; display: block; margin-bottom: 2px; }
+  section { margin-bottom: 40px; }
+
+  footer { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 14px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 18px; }
+  footer button { font: inherit; font-size: 13px; background: none; border: 1px solid var(--border); color: var(--ink-2); padding: 4px 10px; border-radius: 8px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="https://avatars.githubusercontent.com/u/185889482?v=4" alt="" width="88" height="88">
+    <div>
+      <h1>Oren Mazon</h1>
+      <p class="tag">MSc Neuroscience, Tel Aviv University · data analysis, neural decoding and machine learning</p>
+      <div class="links">
+        <a href="https://github.com/orenmazon" rel="me"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>github.com/orenmazon</a>
+        <a href="mailto:orenmazon13@gmail.com"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 2h12.5c.97 0 1.75.78 1.75 1.75v8.5A1.75 1.75 0 0 1 14.25 14H1.75A1.75 1.75 0 0 1 0 12.25v-8.5C0 2.78.78 2 1.75 2zM1.5 12.25c0 .14.11.25.25.25h12.5a.25.25 0 0 0 .25-.25V5.81L8.38 9.4a.75.75 0 0 1-.76 0L1.5 5.81v6.44zm13-8.5v-.25a.25.25 0 0 0-.25-.25H1.75a.25.25 0 0 0-.25.25v.25L8 7.88l6.5-4.13z"/></svg>orenmazon13@gmail.com</a>
+      </div>
+    </div>
+  </header>
+
+  <p class="about">I analyse data to answer concrete questions: from Neuropixels recordings of cortical populations to product analytics of a mobile game. I care about getting the method right (leak-free cross-validation, permutation nulls, confounder checks) and about explaining the result plainly. Below are selected projects with code, write-ups and interactive results.</p>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="grid" id="projects"></div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li><b>Analysis</b> Python (pandas, NumPy, scikit-learn, PyTorch), SQL (BigQuery), MATLAB</li>
+      <li><b>Methods</b> cohort and funnel analysis, population decoding, hidden Markov models, permutation tests, cross-validation</li>
+      <li><b>Neuroscience</b> Neuropixels, Kilosort/Phy spike sorting, PSTH and raster analysis</li>
+      <li><b>Communication</b> Jupyter notebooks, interactive dashboards (Plotly), written reports</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© <span id="year"></span> Oren Mazon</span>
+    <button type="button" id="theme" aria-label="Toggle colour theme">Toggle theme</button>
+  </footer>
+</div>
+
+<script>
+  // Add a project: one object per card, newest first.
+  const projects = [
+    {
+      title: 'Flood-It! New Player Retention Analysis',
+      subtitle: 'Cohort and funnel analysis in BigQuery SQL',
+      text: 'Why do 4 in 5 new players never return after their first day? A fixed-cohort retention analysis of 2,956 players of a mobile puzzle game on Google’s public Firebase dataset. Finds that winning a game on day 0 is linked to more than double the day 1 return rate, controls for how much players played, and proposes an A/B test.',
+      chips: ['SQL', 'BigQuery', 'Cohort analysis', 'Funnels', 'Python', 'Plotly'],
+      repo: 'https://github.com/orenmazon/flood-it-retention-analysis',
+      demo: { label: 'Interactive dashboard', url: 'https://orenmazon.github.io/flood-it-retention-analysis/' },
+    },
+    {
+      title: 'Bitter Taste Coding in Rat Gustatory Cortex',
+      subtitle: 'MSc thesis: population decoding, HMMs and spike-train topology',
+      text: 'Does the cortical population encode which bitter compound was delivered, or only how intense it is? Three independent methods on Neuropixels recordings (a linear decoder, a transformer decoder and a structured Poisson hidden Markov model) converge: concentration is decoded at 81 to 95%, taste identity sits at chance. Built with leak-free cross-validation, within-fold feature selection and permutation nulls.',
+      chips: ['Python', 'PyTorch', 'scikit-learn', 'hmmlearn', 'Neuropixels', 'Transformers'],
+      repo: 'https://github.com/orenmazon/bitter-taste-cortical-coding',
+      demo: null,
+    },
+  ];
+
+  const ghIcon = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>';
+  const extIcon = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .14.11.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.78 2.78 2 3.75 2zm6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.06-1.06l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1z"/></svg>';
+  const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  document.getElementById('projects').innerHTML = projects.map(p => `
+    <article class="card">
+      <h3><a href="${p.repo}">${esc(p.title)}</a></h3>
+      <p class="sub">${esc(p.subtitle)}</p>
+      <p>${esc(p.text)}</p>
+      <div class="chips">${p.chips.map(c => `<span class="chip">${esc(c)}</span>`).join('')}</div>
+      <div class="actions">
+        ${p.demo ? `<a class="btn primary" href="${p.demo.url}">${extIcon}${esc(p.demo.label)}</a>` : ''}
+        <a class="btn" href="${p.repo}">${ghIcon}Code and write-up</a>
+      </div>
+    </article>`).join('');
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const root = document.documentElement;
+  const btn = document.getElementById('theme');
+  try { const s = localStorage.getItem('theme'); if (s) root.setAttribute('data-theme', s); } catch (e) {}
+  btn.addEventListener('click', () => {
+    const dark = root.getAttribute('data-theme') === 'dark' || (!root.hasAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches);
+    const next = dark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+</script>
+</body>
+</html>
